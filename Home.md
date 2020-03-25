@@ -58,3 +58,5 @@ dotnet run
 * [Git 提交日志规范](git-conventions)
 
 * [开发环境搭建](dev-stack-setup)
+
+与本项目相关的技术文档或页面，可以在[此页面](knowledge-base)找到。
