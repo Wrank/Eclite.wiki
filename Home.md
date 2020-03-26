@@ -59,4 +59,6 @@ dotnet run
 
 * [开发环境搭建](dev-stack-setup)
 
+* [分支策略](branch-policy)
+
 与本项目相关的技术文档或页面，可以在[此页面](knowledge-base)找到。
