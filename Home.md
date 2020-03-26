@@ -23,7 +23,8 @@ git clone https://github.com/Wrank/Eclite.git
 # 加载git submodules:
 
 cd ~/Eclite
-git submodule --init
+git submodule init
+git submodule update
 
 ```
 
